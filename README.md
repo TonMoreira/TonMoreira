@@ -35,6 +35,7 @@ Meu trabalho vai além de resolver chamados: atuo investigando a causa raiz dos 
 
 ### 💼 Experiência
 - **Analista de Suporte N2 — Mapia.Ai** *(out/2026 – atual)*: Backoffice interno, análises investigativas em DynamoDB, ajustes em AWS (SSO), apoio técnico aos consultores, testes funcionais/API e automação de rotinas.
+- **QA Analyst (Freelancer) — Cyberassured** *(out/2025 – nov/2026 | London, remoto)*: Testes manuais, funcionais, integrados e exploratórios em aplicações web e mobile, mapeamento de cenários/casos de teste, reporte de bugs, regressão e validação cross-browser/cross-device.
 - **Analista de Suporte — Mapia.Ai** *(jul/2024 – out/2026)*: Atendimento especializado, treinamentos, relatórios analíticos e testes funcionais.
 - **Suporte de Sistema — TSMX (ERP SGP)** *(jun/2022 – jun/2024)*: Suporte técnico, integrações via API (bancos, TV e telefonia), alterações em lote com Python, documentação e testes.
 - **Suporte Técnico — Cabo Telecom** *(ago/2019 – jun/2022)*: Diagnóstico e resolução de incidentes de internet, TV e telefonia.
